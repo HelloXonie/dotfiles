@@ -13,4 +13,7 @@ sudo apt install -y \
   tree \
   python3-pip
 
-echo "Done! Don't forget to clone your nvim config into ~/.config/nvim"
+echo "Cloning nvim config..."
+git clone https://github.com/HelloXonie/helloxonie_NeovimConfig.git ~/.config/nvim
+
+echo "Done! Open nvim and run ':Lazy sync' to install plugins"
