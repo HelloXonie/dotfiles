@@ -11,7 +11,8 @@ sudo apt install -y \
   htop \
   ripgrep \
   tree \
-  python3-pip
+  python3-pip \
+	xclip
 
 echo "Cloning nvim config..."
 git clone https://github.com/HelloXonie/helloxonie_NeovimConfig.git ~/.config/nvim
